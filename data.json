@@ -1,0 +1,186 @@
+{
+  "projects": [
+    {
+      "id": 9,
+      "title": "HM Dental Family",
+      "description": "An Electronic Medical Record (EMR) system built with Clean Architecture to replace a time-consuming manual workflow. It seamlessly digitizes patient data and organizes histories, featuring robust modules for medical records, visit logs, and doctor management, all secured via cross-domain token-based authentication.",
+      "techstack": "Next.js, TailwindCSS",
+      "image": "/uploads/projects/1774863818071-238598840-dashboard.PNG",
+      "start_month": 1,
+      "start_year": 2025,
+      "end_month": 5,
+      "end_year": 2025
+    },
+    {
+      "id": 8,
+      "title": "Roti Maryam Salman",
+      "description": "An ERP system developed using SCRUM to solve complex branch management, product tracking, and distribution issues across multiple bakery outlets. Key features include a robust stock opname module with office-approval workflows to validate physical inventory, distribution route tracking, and a dynamic role-based employee location mapping.",
+      "techstack": "Next.js, TailwindCSS",
+      "image": "/uploads/projects/1774863798203-727494081-rotimaryamsalman.PNG",
+      "start_month": 6,
+      "start_year": 2024,
+      "end_month": 12,
+      "end_year": 2024
+    },
+    {
+      "id": 7,
+      "title": "Cyber Solve Academy",
+      "description": "An e-learning platform developed to solve the lack of centralized, technology-driven education and training solutions.",
+      "techstack": "Next JS, Wordpress",
+      "image": "/assets/projects/cyber-solve-academy.png",
+      "start_month": 1,
+      "start_year": 2024,
+      "end_month": 3,
+      "end_year": 2024
+    },
+    {
+      "id": 6,
+      "title": "Ekspor Rempah",
+      "description": "A spice product management and information portal designed to streamline export tracking and simplify distribution data.",
+      "techstack": "Next JS, Wordpress",
+      "image": "/assets/projects/ekspor-rempah.png",
+      "start_month": 2,
+      "start_year": 2024,
+      "end_month": 4,
+      "end_year": 2024
+    },
+    {
+      "id": 5,
+      "title": "Function App",
+      "description": "A custom utility application built to automate repetitive operational tasks and significantly increase workflow efficiency.",
+      "techstack": "Next JS, Wordpress",
+      "image": "/assets/projects/function.png",
+      "start_month": 2,
+      "start_year": 2024,
+      "end_month": 4,
+      "end_year": 2024
+    },
+    {
+      "id": 4,
+      "title": "MDD",
+      "description": "A mobile design prototype developed to tangibly demonstrate UI/UX concepts and core app functionalities to stakeholders.",
+      "techstack": "Next JS, Wordpress",
+      "image": "/assets/projects/mdd.png",
+      "start_month": 3,
+      "start_year": 2024,
+      "end_month": 5,
+      "end_year": 2024
+    },
+    {
+      "id": 3,
+      "title": "Selasar",
+      "description": "A community platform designed to solve communication silos by fostering sharing, networking, and direct collaboration among its users.",
+      "techstack": "Next JS, Wordpress",
+      "image": "/assets/projects/selasar.png",
+      "start_month": 4,
+      "start_year": 2024,
+      "end_month": 6,
+      "end_year": 2024
+    },
+    {
+      "id": 2,
+      "title": "SIB",
+      "description": "A robust web-based information system developed to securely manage, organize, and structure internal organizational data.",
+      "techstack": "PHP, Bootstrap",
+      "image": "/assets/projects/sib.png",
+      "start_month": 5,
+      "start_year": 2024,
+      "end_month": 7,
+      "end_year": 2024
+    },
+    {
+      "id": 1,
+      "title": "Surat Keluar",
+      "description": "An automated document system built for KPP Pratama Karanganyar to directly solve the time-consuming and manual process of printing outgoing internal letters.",
+      "techstack": "PHP, JQuery, Bootstrap",
+      "image": "/assets/projects/surat-keluar.png",
+      "start_month": 12,
+      "start_year": 2022,
+      "end_month": 1,
+      "end_year": 2023
+    }
+  ],
+  "experiences": [
+    {
+      "id": 6,
+      "title": "Full Stack Developer",
+      "companyName": "Syameer Technology",
+      "type": "Freelance",
+      "description": "Syameer Technology is a technology agency that provides services such as web development, application development, and IT consulting. As a Fullstack Developer, I worked on multiple client projects, focusing on building scalable, maintainable, and business-oriented systems.",
+      "companyImage": "",
+      "start_month": 12,
+      "start_year": 2025,
+      "end_month": null,
+      "end_year": null
+    },
+    {
+      "id": 5,
+      "title": "Frontend Developer",
+      "companyName": "Function Team",
+      "type": "Internship",
+      "description": "Function is a startup that provides retail space services. As a front-end developer, I make projects scalable and easy to maintain using several software design principles, such as DRY, KISS, and others. Optimizing code to follow best practices.",
+      "companyImage": "/uploads/experiences/1774865309481-569146959-functionteamlogo.jpeg",
+      "start_month": 2,
+      "start_year": 2025,
+      "end_month": 7,
+      "end_year": 2025
+    },
+    {
+      "id": 4,
+      "title": "User Interface Designer",
+      "companyName": "Green Living Support (GLS)",
+      "type": "Internship",
+      "description": "Green Living Support (GLS) is an organization dedicated to promoting sustainable living by providing eco-friendly solutions and community support. As a UI/UX Designer, I am responsible for creating their new website design focusing on delivering a clean, intuitive, and user-centered experience.",
+      "companyImage": "/uploads/experiences/1774865270776-133859391-1699677608165.jpeg",
+      "start_month": 2,
+      "start_year": 2025,
+      "end_month": 4,
+      "end_year": 2025
+    },
+    {
+      "id": 3,
+      "title": "Founder",
+      "companyName": "JasaWebJateng",
+      "type": "Freelance",
+      "description": "JasaWebJateng is a software development agency that helps businesses solve different problems through services such as information system development, data management, and other technology solutions. We have also created several websites, including a Company Profile for Selasar, SIB, and more.",
+      "companyImage": "/uploads/experiences/1774865242005-61552724-jasawebjateng.png",
+      "start_month": 11,
+      "start_year": 2023,
+      "end_month": 11,
+      "end_year": 2024
+    },
+    {
+      "id": 2,
+      "title": "Frontend Developer",
+      "companyName": "Cyber Solve Academy",
+      "type": "Freelance",
+      "description": "Cyber Solve Academy is an organization dedicated to promoting cybersecurity education and providing cybersecurity services. As a Front-End Developer, I am responsible for building the website with a modern and elegant design, while also integrating backend processes with the frontend.",
+      "companyImage": "/uploads/experiences/1774865221117-844046239-cybersolveacademylogo.jpeg",
+      "start_month": 12,
+      "start_year": 2023,
+      "end_month": 2,
+      "end_year": 2024
+    },
+    {
+      "id": 1,
+      "title": "Full Stack Developer",
+      "companyName": "PT Toekang Digital Indonesia",
+      "type": "Internship",
+      "description": "PT Toekang Digital is a company focused on web development and digital solutions. As a Fullstack Developer, I worked on various web-based projects, including student registration systems, company profile websites, and POS (Point of Sale) applications.",
+      "companyImage": "/uploads/experiences/1774865085660-533502368-images.jpeg",
+      "start_month": 8,
+      "start_year": 2023,
+      "end_month": 11,
+      "end_year": 2023
+    }
+  ],
+  "users": [
+    {
+      "id": 2,
+      "name": "Naufal Admin",
+      "email": "naufal.admin@gmail.com",
+      "password": "$2b$10$u7fottma8bZBJDB0tDTChOD1qvoqt0cwTi42X9kB4LGAZOJApIAu.",
+      "createdAt": "2026-03-30T15:38:00.000Z"
+    }
+  ]
+}

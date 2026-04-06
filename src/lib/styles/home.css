@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+header,
+section,
+footer {
+  /* width: 100%; */
+  @apply w-full md:w-[80%] lg:w-[60%] m-auto;
+}
